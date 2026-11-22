@@ -10,6 +10,17 @@
         "Calamus"
     ],
 
+    "Pongo tapanuliensis": [
+        "Streblus elongatus",
+        "Artocarpus elasticus",
+        "Archidendron",
+        "Ficus",
+        "Durio",
+        "Mangifera",
+        "Nephelium",
+        "Calamus"
+    ],
+
     "Pongo pygmaeus": [
         "Ficus",
         "Artocarpus",
@@ -38,18 +49,5 @@
         "Macaranga",
         "Macaranga rhizinoides",
         "Pangium edule"
-    ],
-
-    "Manouria emys": [
-        "Alocasia sarawakensis",
-        "Clidemia hirta",
-        "Diplazium esculentum",
-        "Etlingera coccinea",
-        "Ficus",
-        "Durio",
-        "Artocarpus",
-        "Epipremnum aureum",
-        "Begonia",
-        "Phrynium"
     ]
 }
