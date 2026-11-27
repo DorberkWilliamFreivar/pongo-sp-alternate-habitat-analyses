@@ -1,0 +1,5 @@
+observation_id,taxon_id,species,latitude,longitude,observed_on,time_observed_at,quality_grade,positional_accuracy,obscured
+249878440,1460282,Pandanus sarasinorum,-1.673033,120.27338,2011-03-26,2011-03-26T16:39:00+08:00,research,1000.0,False
+196764510,1460282,Pandanus sarasinorum,-2.1932400399,120.75432937,2023-12-22,2023-12-22T08:49:00+08:00,research,,False
+196761228,1460282,Pandanus sarasinorum,-0.71432716,120.05335377,2023-12-21,2023-12-21T10:18:00+08:00,research,,False
+148014109,1460282,Pandanus sarasinorum,-1.3094773897,120.3087759653,2023-02-01,2023-02-01T15:07:44+08:00,research,4.0,False

@@ -1,0 +1,4 @@
+observation_id,taxon_id,species,latitude,longitude,observed_on,time_observed_at,quality_grade,positional_accuracy,obscured
+332561327,369548,Litsea glutinosa,-7.5887486947,110.6276169419,2025-12-28,2025-12-28T10:57:37+07:00,research,50.0,False
+167180225,369548,Litsea glutinosa,-6.9803319167,110.8366241389,2023-06-11,2023-06-11T08:01:22+07:00,research,,False
+166800801,369548,Litsea glutinosa,-6.9778847778,110.8367538333,2023-06-11,2023-06-11T10:44:10+07:00,research,,False

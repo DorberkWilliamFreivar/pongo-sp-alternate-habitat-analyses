@@ -5,3 +5,7 @@ openmeteo_requests
 geopandas
 pandas
 numpy
+folium>=0.12
+matplotlib 
+mapclassify
+openpyxl
