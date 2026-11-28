@@ -93,12 +93,42 @@ class GRID:
         chech = self.df_kord.groupby("ORIG_FID").size();
         print(chech.value_counts().sort_index());
 
+    def labeling_landcover(self):
+        self.df_master = self.df_master.drop(columns=['Id']);
+        self.df_kord = self.df_kord.drop(columns=['Id', 'OBJECTID']);
+        for idx, df in enumerate([self.df_master, self.df_kord]):
+            cols_raw = df.columns.tolist();
+            cols_lc_raw = [val for val in cols_raw if val.startswith('VALUE_')];
+            cols_lc_num = [val[6:] for val in cols_lc_raw];
+
+            dict_neu_label = {};
+            for raw, num in zip(cols_lc_raw, cols_lc_num):
+                label = lc25_json[num].split();
+                label = "_".join(word for word in label)+"_persentage";
+                dict_neu_label[raw] = label;
+
+            df = df.rename(columns=dict_neu_label);
+            df = self.persentage_landcover(df);
+            if idx == 0: self.df_master = None; self.df_master = df;
+            if idx == 1: self.df_kord = None; self.df_kord = df;
+
+    def persentage_landcover(self, df):
+        cols_lc_true = df.columns.tolist()[:21];
+        df["total_area"] = df[cols_lc_true].sum(axis=1);
+
+        for col in cols_lc_true:
+            df[col] = df[col] * 100 / df["total_area"];
+        return df;
+
     def process(self):
         self.drop_duplicate_df();
         self.check_unique_pts();
+        self.labeling_landcover();
     
-    def save_to_csv(self, filaname):
-        pass
+    def save_to_csv(self, filename_master, filename_kord):
+        self.df_master.to_csv(kind_os.path.join(self.OUTPUT_DIR, filename_master), encoding="utf-8-sig", index=False);
+        self.df_kord.to_csv(kind_os.path.join(self.OUTPUT_DIR, filename_kord), encoding="utf-8-sig", index=False);
+        print("\nFile", filename_master, "dan", filename_kord, "telah berhasil labeling ulang, dan dihitung persenan trs disimpen...");
 
 # // API CLASS
 class API_OPEN_METEO:
@@ -350,7 +380,7 @@ class PATH_FILE:
             HUTAN_LINDUNG_01_XLSX = FUNCTION_UTILS.get_file('hutan_lindung_01.xlsx');
             HUTAN_LINDUNG_02_XLSX = FUNCTION_UTILS.get_file('hutan_lindung_02.xlsx');
             LANDCOVER2025_GRID_25KM_XLSX = FUNCTION_UTILS.get_file('LAND_COVER25_PERGRID_25KM.xlsx');
-            MASTERGRID_25KM_NOKORD_XLSX = FUNCTION_UTILS.get_file('MASTER_GRID25KM_NO_KORD.xlsx');
+            MASTERGRID_25KM_NOKORD_XLSX = FUNCTION_UTILS.get_file('MASTER_GRID25KM_TRUE_NOKORD.xlsx');
             # // note: btw utk df ini sebenarnya udah dipecah jd 5 csv yg beda utk mudah di req api weathernya, jd kode ni tidak berfungsi lagi lek
             # // note: dan ini btw akan hanya berjalan kalau si process_shp dijalanin, jd jalanin process_shp dlu, bru nnti outputnya csv ini
             # PT_CSV = FUNCTION_UTILS.get_file('Pongo_tapanuliensis.csv');
@@ -433,6 +463,7 @@ class MAIN:
     def process_grid(self):
         GRID_LC25 = GRID(df_master=MASTERLC25_GRID_25KM_NOKORD_XL, df_kord=LC25_GRID_25KM_XL);
         GRID_LC25.process();
+        GRID_LC25.save_to_csv(filename_master="persen_lc25_master_nokord.csv", filename_kord="persen_lc25_kord.csv");
 
     def process_shp(self):
         SHP = SHAPEFILE();
@@ -478,7 +509,7 @@ class MAIN:
         PATH_FILE.init_file(state=True);
         self.init_class_other();
 
-        # self.process_json();
+        self.process_json();
         self.process_xlsx();
         self.process_geopatial();
         # self.process_csv_pongos();
