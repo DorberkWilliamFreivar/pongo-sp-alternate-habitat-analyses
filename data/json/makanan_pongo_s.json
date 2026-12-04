@@ -19,7 +19,6 @@
     "Syzygium": 333,
     "Hoya": 333,
     "Durio": 333,
-    "Ficus": 333,
     "Mangifera": 333,
     "Macaranga": 333,
     "Gnetum": 200,
@@ -29,5 +28,8 @@
     "Pternandra": 60,
     "Palaquium": 54,
     "Zanthoxylum": 48,
-    "Gonystylus": 46
+    "Gonystylus": 46,
+    "Artocarpus":1347,
+    "Morus": 202,
+    "Ficus":7900
 }

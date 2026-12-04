@@ -1,0 +1,167 @@
+
+{
+    "SUMATERA": {
+        "GRID_1": {
+            "JUMLAH": 1500,
+            "LAT_MIN": 3.788306,
+            "LAT_MAX": 5.055499,
+            "LON_MIN": 96.352706,
+            "LON_MAX": 97.918046
+        },
+        "GRID_2": {
+            "JUMLAH": 1500,
+            "LAT_MIN": 2.372219,
+            "LAT_MAX": 3.628094,
+            "LON_MIN": 97.463161,
+            "LON_MAX": 99.403113
+        },
+        "GRID_3": {
+            "JUMLAH": 1500,
+            "LAT_MIN": 0.085097,
+            "LAT_MAX": 1.663577,
+            "LON_MIN": 98.948228,
+            "LON_MAX": 102.761237
+        },
+        "GRID_4": {
+            "JUMLAH": 1500,
+            "LAT_MIN": -2.135324,
+            "LAT_MAX": -0.021940,
+            "LON_MIN": 99.978409,
+            "LON_MAX": 103.724524
+        },
+        "GRID_5": {
+            "JUMLAH": 1500,
+            "LAT_MIN": -4.112372,
+            "LAT_MAX": -2.522994,
+            "LON_MIN": 101.971870,
+            "LON_MAX": 105.530686
+        },
+        "GRID_6": {
+            "JUMLAH": 1500,
+            "LAT_MIN": -5.085881,
+            "LAT_MAX": -4.485929,
+            "LON_MIN": 103.563976,
+            "LON_MAX": 105.396896
+        }
+    },
+
+    "KALIMANTAN": {
+        "GRID_1": {
+            "JUMLAH": 1500,
+            "LAT_MIN": -2.656773,
+            "LAT_MAX": 0.825003,
+            "LON_MIN": 110.284420,
+            "LON_MAX": 116.031607
+        },
+        "GRID_2": {
+            "JUMLAH": 1500,
+            "LAT_MIN": 1.074946,
+            "LAT_MAX": 3.641320,
+            "LON_MIN": 115.656997,
+            "LON_MAX": 117.596949
+        }
+    },
+
+    "JAWA": {
+        "GRID_1": {
+            "JUMLAH": 100000,
+            "LAT_MIN": -8.336754,
+            "LAT_MAX": -5.899002,
+            "LON_MIN": 106.217172,
+            "LON_MAX": 114.097429
+        }
+    },
+
+    "SULAWESI": {
+        "GRID_1": {
+            "JUMLAH": 1500,
+            "LAT_MIN": 0.449323,
+            "LAT_MAX": 1.185087,
+            "LON_MIN": 120.860721,
+            "LON_MAX": 124.058298
+        },
+        "GRID_2": {
+            "JUMLAH": 1500,
+            "LAT_MIN": -2.493261,
+            "LAT_MAX": -1.316582,
+            "LON_MIN": 119.402413,
+            "LON_MAX": 121.275470
+        },
+        "GRID_3": {
+            "JUMLAH": 1500,
+            "LAT_MIN": -4.816308,
+            "LAT_MAX": -2.947632,
+            "LON_MIN": 119.482686,
+            "LON_MAX": 120.165014
+        },
+        "GRID_4": {
+            "JUMLAH": 1500,
+            "LAT_MIN": -3.935879,
+            "LAT_MAX": -2.667011,
+            "LON_MIN": 121.128301,
+            "LON_MAX": 122.305651
+        }
+    },
+
+    "NT": {
+        "GRID_1": {
+            "JUMLAH": 1500,
+            "LAT_MIN": -8.866972,
+            "LAT_MAX": -8.549579,
+            "LON_MIN": 116.927301,
+            "LON_MAX": 117.529355
+        },
+        "GRID_2": {
+            "JUMLAH": 1500,
+            "LAT_MIN": -8.893409,
+            "LAT_MAX": -8.430487,
+            "LON_MIN": 119.817161,
+            "LON_MAX": 121.676839
+        },
+        "GRID_3": {
+            "JUMLAH": 1500,
+            "LAT_MIN": -10.001982,
+            "LAT_MAX": -9.421746,
+            "LON_MIN": 119.442549,
+            "LON_MAX": 120.419215
+        },
+        "GRID_4": {
+            "JUMLAH": 1500,
+            "LAT_MIN": -9.949275,
+            "LAT_MAX": -9.461339,
+            "LON_MIN": 123.817476,
+            "LON_MAX": 124.566699
+        }
+    },
+
+    "PAPUA": {
+        "GRID_1": {
+            "JUMLAH": 1500,
+            "LAT_MIN": -1.919124,
+            "LAT_MAX": -0.701979,
+            "LON_MIN": 132.089878,
+            "LON_MAX": 133.789009
+        },
+        "GRID_2": {
+            "JUMLAH": 1500,
+            "LAT_MIN": -3.744066,
+            "LAT_MAX": -2.662077,
+            "LON_MIN": 133.003229,
+            "LON_MAX": 134.488296
+        },
+        "GRID_3": {
+            "JUMLAH": 1500,
+            "LAT_MIN": -5.091297,
+            "LAT_MAX": -2.488326,
+            "LON_MIN": 136.455006,
+            "LON_MAX": 140.482079
+        },
+        "GRID_4": {
+            "JUMLAH": 1500,
+            "LAT_MIN": -7.445050,
+            "LAT_MAX": -5.291158,
+            "LON_MIN": 138.274548,
+            "LON_MAX": 140.615869
+        }
+    }
+}
