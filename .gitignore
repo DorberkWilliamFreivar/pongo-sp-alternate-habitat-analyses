@@ -1,5 +1,6 @@
 data/geospasial/
 data/csv/clean/
+data/html/
 source/.cache.sqlite
 source/0.12
 source/__pycache__
