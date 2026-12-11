@@ -11,3 +11,5 @@ mapclassify
 openpyxl
 IPython
 streamlit
+joblib
+scikit-learn
