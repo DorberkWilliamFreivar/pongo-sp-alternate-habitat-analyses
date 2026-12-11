@@ -1513,8 +1513,8 @@ Pelajar, peneliti, pegiat konservasi, dan siapa pun yang peduli pada hutan Indon
 
 <div class="wr-tk-cta">
 <h3 class="wr-tk-cta-title">Kenali spesiesnya, jaga hutannya</h3>
-<p class="wr-tk-cta-sub">Hubungi kami di waldraum@email.com</p>
-<a href="mailto:waldraum@email.com" class="wr-tk-cta-btn">Kirim email</a>
+<p class="wr-tk-cta-sub">Hubungi kami di dorberkw@email.com</p>
+<a href="mailto:dorberkw@email.com" class="wr-tk-cta-btn">Kirim email</a>
 </div>
 
 <footer class="wr-tk-footer">
@@ -1558,7 +1558,7 @@ Peta dan prediksi potensi habitat orangutan (Pongo sp.) di Sumatera dan Kalimant
 <ul class="wr-tk-links">
 <li><a href="mailto:dorberkw@email.com">dorberkw@email.com</a></li>
 <li><a href="#tentang">Instagram</a></li>
-<li><a href="#tentang">GitHub</a></li>
+<li><a href="https://github.com/DorberkWilliamFreivar/pongo-sp-alternate-habitat-analyses">GitHub</a></li>
 <li><a href="#tentang">Kota, Indonesia</a></li>
 </ul>
 </div>
