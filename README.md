@@ -174,3 +174,8 @@ Kelompok 07, kelas Sada 25 G:
 - Pedregosa, F., dkk. (2011). Scikit-learn: Machine learning in Python. *JMLR, 12*, 2825–2830.
 
 Daftar pustaka lengkap ada di laporan akhir proyek.
+
+Link PPT: [PPT](https://canva.link/sqfxw9l82aab2i3)
+Link Drive Laporan Akhir: [Laporan Akhir]()
+Link Drive Sitasi GBIF: [Sitasi](https://drive.google.com/file/d/1GFzvQlLytNJIwYfe6tLFnRi_s74wQHpH/view?usp=sharing)
+
