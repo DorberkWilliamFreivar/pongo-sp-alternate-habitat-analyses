@@ -56,12 +56,10 @@ class BERANDA:
     def __init__(self):
         self.hero_uri = None;
         self.logo_uri = None;
-        self.blurz_uri = None;
 
     def load_img(self):
         self.hero_uri = to_data_uri(FUNCTION_UTILS.get_file("header_backgrounds.png"));
         self.logo_uri = to_data_uri(FUNCTION_UTILS.get_file("logos.png"));
-        self.blurz_uri = to_data_uri(FUNCTION_UTILS.get_file("blurz.png"));
         self.pongo1_uri = to_data_uri(FUNCTION_UTILS.get_file("P1.jpg"));
         self.pongo2_uri = to_data_uri(FUNCTION_UTILS.get_file("P2.jpg"));
         self.pongo3_uri = to_data_uri(FUNCTION_UTILS.get_file("P3.jpg"));
