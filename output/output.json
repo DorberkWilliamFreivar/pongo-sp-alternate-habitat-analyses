@@ -1,0 +1,18 @@
+{
+    "proba": [
+        0.0
+    ],
+    "pred": [
+        0
+    ],
+    "temperature": 26.715938377049177,
+    "surface_pressure": 1009.8323902459017,
+    "precipitation": 7.5412569349180325,
+    "humidity": 86.69087418579235,
+    "soil_moisture": 0.3187718608743169,
+    "wind_speed": 6.310955688524589,
+    "elevation": 6.0,
+    "apparent_temperature_mean_mean": 32.206338289617484,
+    "shortwave_radiation_sum_mean": 19.171830601092896,
+    "et0_fao_evapotranspiration_mean": 3.9519076923497267
+}

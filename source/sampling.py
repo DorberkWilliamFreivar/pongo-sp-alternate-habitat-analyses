@@ -81,14 +81,14 @@ class SHAPEFILE_HUTAN_LINDUNG:
         self.coords_df.to_csv(kind_os.path.join(self.OUTPUT_DIR, filename), encoding="utf-8-sig", index=False);
 
 # // CODE PROCESS RUN IN HERE DISINI 
-SHP_HL = SHAPEFILE_HUTAN_LINDUNG();
-SHP_HL.get_data(FUNCTION_UTILS.get_file('HUTAN_LINDUNG_00.shp'), n=40);
-SHP_HL.save_to_csv('HUTAN_LINDUNG_00.csv');
-SHP_HL.save_to_html('HUTAN_LINDUNG_00.html');
+# SHP_HL = SHAPEFILE_HUTAN_LINDUNG();
+# SHP_HL.get_data(FUNCTION_UTILS.get_file('HUTAN_LINDUNG_00.shp'), n=40);
+# SHP_HL.save_to_csv('HUTAN_LINDUNG_00.csv');
+# SHP_HL.save_to_html('HUTAN_LINDUNG_00.html');
 
-SHP_HL.get_data(FUNCTION_UTILS.get_file('HUTAN_LINDUNG_01.shp'), n=40);
-SHP_HL.save_to_csv('HUTAN_LINDUNG_01.csv');
-SHP_HL.save_to_html('HUTAN_LINDUNG_01.html');
+# SHP_HL.get_data(FUNCTION_UTILS.get_file('HUTAN_LINDUNG_01.shp'), n=40);
+# SHP_HL.save_to_csv('HUTAN_LINDUNG_01.csv');
+# SHP_HL.save_to_html('HUTAN_LINDUNG_01.html');
 
 class SAMPLING_KORDS:
     def __init__(self, df_master=None, df_hl=None, df_pa=None, df_pt=None, df_pp=None, just_get=False):
@@ -284,7 +284,7 @@ class SAMPLING_KORDS:
             padding: 10px 20px;
             border-radius: 8px;
             box-shadow: 0 2px 6px rgba(0,0,0,0.3);
-            font-size: 18px;
+            font-size: 10px;
             font-weight: bold;
         ">
             {text}

@@ -1,0 +1,668 @@
+{
+    "Pongo Abelii": {
+        "total_area_first": [
+            3730670.702996894,
+            625706384.0992124
+        ],
+        "elevation_first": [
+            0.0,
+            2331.28
+        ],
+        "temperature_2m_mean_mean": [
+            14.084975170860657,
+            27.977921211174863
+        ],
+        "temperature_2m_min_min": [
+            6.837182575,
+            24.102061000000003
+        ],
+        "temperature_2m_max_max": [
+            20.95306362,
+            38.787010859999995
+        ],
+        "apparent_temperature_mean_mean": [
+            14.176014199822406,
+            32.09943133352459
+        ],
+        "apparent_temperature_min_min": [
+            4.169361862,
+            25.732985929999998
+        ],
+        "apparent_temperature_max_max": [
+            23.02086803,
+            43.070763480000004
+        ],
+        "precipitation_sum_sum": [
+            1154.5150217405999,
+            6089.778048136502
+        ],
+        "precipitation_sum_mean": [
+            3.154412627706557,
+            16.63873783643853
+        ],
+        "precipitation_sum_max": [
+            29.35800021,
+            140.09100000000058
+        ],
+        "precipitation_hours_sum": [
+            1560.79,
+            4302.9800000000005
+        ],
+        "precipitation_hours_mean": [
+            4.264453551912569,
+            11.756775956284155
+        ],
+        "relative_humidity_2m_mean_mean": [
+            71.35564044786885,
+            91.8157974032787
+        ],
+        "relative_humidity_2m_min_min": [
+            15.96588883,
+            54.96254460000006
+        ],
+        "relative_humidity_2m_max_max": [
+            93.0289708,
+            100.0
+        ],
+        "pressure_msl_mean_mean": [
+            1009.9975711005463,
+            1016.2514541215846
+        ],
+        "pressure_msl_min_min": [
+            1003.2,
+            1011.1070000000001
+        ],
+        "pressure_msl_max_max": [
+            1015.6,
+            1022.7280000000001
+        ],
+        "surface_pressure_mean_mean": [
+            776.1402116213116,
+            1010.7461950051912
+        ],
+        "wind_speed_10m_mean_mean": [
+            2.882467977322404,
+            17.213568445882515
+        ],
+        "wind_speed_10m_mean_min": [
+            1.572373683,
+            5.341310129000021
+        ],
+        "wind_speed_10m_mean_max": [
+            4.974497864,
+            36.123152880000006
+        ],
+        "wind_speed_10m_min_min": [
+            0.0,
+            0.35999998
+        ],
+        "wind_speed_10m_max_max": [
+            10.383987,
+            44.82758947000001
+        ],
+        "wind_gusts_10m_mean_mean": [
+            11.776470602215847,
+            27.778490403934438
+        ],
+        "wind_gusts_10m_mean_min": [
+            7.259248707,
+            12.840752720000012
+        ],
+        "wind_gusts_10m_mean_max": [
+            17.31345,
+            56.598295350000036
+        ],
+        "wind_gusts_10m_min_min": [
+            0.71999997,
+            5.7599998
+        ],
+        "wind_gusts_10m_max_max": [
+            33.12,
+            71.69040000000004
+        ],
+        "wind_direction_10m_dominant_circular_mean": [
+            14.38917972417326,
+            342.23348719671156
+        ],
+        "shortwave_radiation_sum_sum": [
+            5827.3953,
+            8006.0375
+        ],
+        "shortwave_radiation_sum_mean": [
+            15.921845081967213,
+            21.874419398907104
+        ],
+        "shortwave_radiation_sum_max": [
+            23.4058,
+            27.8428
+        ],
+        "et0_fao_evapotranspiration_sum": [
+            1038.3902279569002,
+            1861.422149871
+        ],
+        "et0_fao_evapotranspiration_mean": [
+            2.837131770374044,
+            5.0858528685
+        ],
+        "et0_fao_evapotranspiration_max": [
+            4.526822218,
+            8.219442370000001
+        ],
+        "soil_moisture_0_to_7cm_mean_mean": [
+            0.0,
+            0.5610500533166667
+        ],
+        "soil_moisture_28_to_100cm_mean_mean": [
+            0.0,
+            0.5149914343199463
+        ],
+        "soil_temperature_0_to_7cm_mean_mean": [
+            14.1958752618306,
+            30.21885872057377
+        ],
+        "soil_temperature_28_to_100cm_mean_mean": [
+            14.116848022527321,
+            29.758853339316943
+        ],
+        "daylight_duration_mean": [
+            43596.295579234975,
+            43632.681418032786
+        ],
+        "sunshine_duration_mean": [
+            26106.147671054645,
+            38403.98610811968
+        ],
+        "food_spp_first": [
+            -1.0,
+            3373.0
+        ],
+        "food_available?_first": [
+            0.0,
+            1.0
+        ],
+        "TEMP_ANNUAL_RANGE": [
+            6.963910099999997,
+            20.380000740000003
+        ],
+        "APPARENT_TEMP_RANGE": [
+            11.967247640000002,
+            24.324781218000005
+        ],
+        "PRECIP_INTENSITY_RATIO_SYM": [
+            -0.31981706751165623,
+            0.21296538191568418
+        ],
+        "PRECIP_PEAK_RATIO_SYM": [
+            0.6108675456242787,
+            0.9158114811041064
+        ],
+        "SUNSHINE_DAYLIGHT_RATIO_SYM": [
+            -0.2512751982553583,
+            -0.06336803910344335
+        ],
+        "ARIDITY_INDEX_RATIO_SYM": [
+            -0.707730418607165,
+            0.2023206401181019
+        ],
+        "SOIL_MOISTURE_DIFF": [
+            -0.023208988435792364,
+            0.06679943558087438
+        ],
+        "SOIL_TEMPERATURE_DIFF": [
+            -1.4616885244294066e-05,
+            0.531676082213113
+        ],
+        "WIND_SPEED_RANGE": [
+            10.383987,
+            44.82758947000001
+        ],
+        "WIND_GUST_INTENSITY_RATIO_SYM": [
+            0.18782079392297799,
+            0.7121349711394594
+        ]
+    },
+    "Pongo Tapanuliensis": {
+        "total_area_first": [
+            3761560.796317568,
+            625706384.0992076
+        ],
+        "elevation_first": [
+            0.0,
+            1442.7199999999993
+        ],
+        "temperature_2m_mean_mean": [
+            17.571525334863388,
+            27.977843576174863
+        ],
+        "temperature_2m_min_min": [
+            11.392073320000002,
+            24.101032
+        ],
+        "temperature_2m_max_max": [
+            25.92580276,
+            38.78655791999999
+        ],
+        "apparent_temperature_mean_mean": [
+            19.05656694797814,
+            32.09883594
+        ],
+        "apparent_temperature_min_min": [
+            11.26609162,
+            25.930265000000002
+        ],
+        "apparent_temperature_max_max": [
+            29.29174384,
+            43.06899756
+        ],
+        "precipitation_sum_sum": [
+            1157.0800219632,
+            4537.736092893598
+        ],
+        "precipitation_sum_mean": [
+            3.1614208250360654,
+            12.398186046157369
+        ],
+        "precipitation_sum_max": [
+            29.376000119999997,
+            122.1
+        ],
+        "precipitation_hours_sum": [
+            1560.88,
+            4038.0
+        ],
+        "precipitation_hours_mean": [
+            4.264699453551913,
+            11.032786885245901
+        ],
+        "relative_humidity_2m_mean_mean": [
+            71.35993804163934,
+            91.98312103759562
+        ],
+        "relative_humidity_2m_min_min": [
+            16.89427232,
+            53.966098439999996
+        ],
+        "relative_humidity_2m_max_max": [
+            93.04563759999999,
+            100.0
+        ],
+        "pressure_msl_mean_mean": [
+            1009.99834544153,
+            1013.7130906688526
+        ],
+        "pressure_msl_min_min": [
+            1003.2,
+            1008.008
+        ],
+        "pressure_msl_max_max": [
+            1015.6,
+            1020.0
+        ],
+        "surface_pressure_mean_mean": [
+            857.6588660262296,
+            1010.7408724502732
+        ],
+        "wind_speed_10m_mean_mean": [
+            3.8059296407103824,
+            17.213362567202186
+        ],
+        "wind_speed_10m_mean_min": [
+            1.8529435,
+            5.328366787999984
+        ],
+        "wind_speed_10m_mean_max": [
+            7.222066,
+            36.12186336
+        ],
+        "wind_speed_10m_min_min": [
+            0.0,
+            0.35999998
+        ],
+        "wind_speed_10m_max_max": [
+            15.496736,
+            44.82170283999999
+        ],
+        "wind_gusts_10m_mean_mean": [
+            12.192460384393444,
+            27.77212893163934
+        ],
+        "wind_gusts_10m_mean_min": [
+            7.529399304,
+            12.436200999999999
+        ],
+        "wind_gusts_10m_mean_max": [
+            18.90239992,
+            68.37
+        ],
+        "wind_gusts_10m_min_min": [
+            0.71999997,
+            4.334399999999987
+        ],
+        "wind_gusts_10m_max_max": [
+            37.41119988,
+            79.2
+        ],
+        "wind_direction_10m_dominant_circular_mean": [
+            7.164628036462236,
+            339.5862538209787
+        ],
+        "shortwave_radiation_sum_sum": [
+            6101.15,
+            8005.459999999999
+        ],
+        "shortwave_radiation_sum_mean": [
+            16.669808743169398,
+            21.872841530054643
+        ],
+        "shortwave_radiation_sum_max": [
+            23.4076,
+            27.8416
+        ],
+        "et0_fao_evapotranspiration_sum": [
+            1125.689636628,
+            1861.2816840119997
+        ],
+        "et0_fao_evapotranspiration_mean": [
+            3.0756547448852465,
+            5.085469081999999
+        ],
+        "et0_fao_evapotranspiration_max": [
+            4.559718936,
+            8.218662639999998
+        ],
+        "soil_moisture_0_to_7cm_mean_mean": [
+            0.0,
+            0.5610274339912568
+        ],
+        "soil_moisture_28_to_100cm_mean_mean": [
+            0.0,
+            0.5144248939322398
+        ],
+        "soil_temperature_0_to_7cm_mean_mean": [
+            17.780200277158468,
+            30.217499594426226
+        ],
+        "soil_temperature_28_to_100cm_mean_mean": [
+            17.714079816065574,
+            29.7579718379235
+        ],
+        "daylight_duration_mean": [
+            43596.295579234975,
+            43628.53551912568
+        ],
+        "sunshine_duration_mean": [
+            27316.786059311475,
+            38399.106737895076
+        ],
+        "food_spp_first": [
+            -1.0,
+            1593.0
+        ],
+        "food_available?_first": [
+            0.0,
+            1.0
+        ],
+        "TEMP_ANNUAL_RANGE": [
+            6.967587199999997,
+            20.29326755999999
+        ],
+        "APPARENT_TEMP_RANGE": [
+            11.971542080000003,
+            23.676863439999988
+        ],
+        "PRECIP_INTENSITY_RATIO_SYM": [
+            -0.3195658806272091,
+            0.08974156692924688
+        ],
+        "PRECIP_PEAK_RATIO_SYM": [
+            0.6174869929709528,
+            0.9158114811041064
+        ],
+        "SUNSHINE_DAYLIGHT_RATIO_SYM": [
+            -0.2298627468657767,
+            -0.06343301024648024
+        ],
+        "ARIDITY_INDEX_RATIO_SYM": [
+            -0.5699031465840487,
+            0.20161300569032103
+        ],
+        "SOIL_MOISTURE_DIFF": [
+            -0.02319070284153007,
+            0.05854918508743162
+        ],
+        "SOIL_TEMPERATURE_DIFF": [
+            -1.3251803277256615e-05,
+            0.531427632459014
+        ],
+        "WIND_SPEED_RANGE": [
+            15.496736,
+            44.82170283999999
+        ],
+        "WIND_GUST_INTENSITY_RATIO_SYM": [
+            0.18782262898615462,
+            0.6327317185483282
+        ]
+    },
+    "Pongo Pygmaeus": {
+        "total_area_first": [
+            3287912.6987338997,
+            625706384.0993516
+        ],
+        "elevation_first": [
+            0.0,
+            857.0
+        ],
+        "temperature_2m_mean_mean": [
+            21.683712912568303,
+            27.9790339795082
+        ],
+        "temperature_2m_min_min": [
+            15.207173000000001,
+            24.11681
+        ],
+        "temperature_2m_max_max": [
+            28.8087555,
+            38.793503
+        ],
+        "apparent_temperature_mean_mean": [
+            24.951932706284154,
+            32.20741170355191
+        ],
+        "apparent_temperature_min_min": [
+            15.6797105,
+            26.011713999999998
+        ],
+        "apparent_temperature_max_max": [
+            34.25304,
+            43.187017
+        ],
+        "precipitation_sum_sum": [
+            1117.7500185499998,
+            4641.45007468
+        ],
+        "precipitation_sum_mean": [
+            3.05396179931694,
+            12.681557581092896
+        ],
+        "precipitation_sum_max": [
+            29.100001499999998,
+            143.25
+        ],
+        "precipitation_hours_sum": [
+            1559.5,
+            4304.0
+        ],
+        "precipitation_hours_mean": [
+            4.260928961748634,
+            11.759562841530055
+        ],
+        "relative_humidity_2m_mean_mean": [
+            71.29404160382514,
+            90.23121424726776
+        ],
+        "relative_humidity_2m_min_min": [
+            16.721845000000002,
+            54.4705685
+        ],
+        "relative_humidity_2m_max_max": [
+            92.79007999999999,
+            100.0
+        ],
+        "pressure_msl_mean_mean": [
+            1009.9283017622952,
+            1012.3198249043716
+        ],
+        "pressure_msl_min_min": [
+            1003.2,
+            1005.95
+        ],
+        "pressure_msl_max_max": [
+            1015.5,
+            1019.3
+        ],
+        "surface_pressure_mean_mean": [
+            917.3623849863388,
+            1010.8224849590164
+        ],
+        "wind_speed_10m_mean_mean": [
+            3.323531427322404,
+            17.21651937363388
+        ],
+        "wind_speed_10m_mean_min": [
+            1.7048618,
+            5.52683135
+        ],
+        "wind_speed_10m_mean_max": [
+            6.3764435,
+            36.141636000000005
+        ],
+        "wind_speed_10m_min_min": [
+            0.0,
+            0.35999998
+        ],
+        "wind_speed_10m_max_max": [
+            12.894361499999999,
+            44.911964499999996
+        ],
+        "wind_gusts_10m_mean_mean": [
+            11.868360321174862,
+            27.8696715068306
+        ],
+        "wind_gusts_10m_mean_min": [
+            7.259998850000001,
+            12.450001
+        ],
+        "wind_gusts_10m_mean_max": [
+            17.82,
+            55.215
+        ],
+        "wind_gusts_10m_min_min": [
+            0.71999997,
+            4.68
+        ],
+        "wind_gusts_10m_max_max": [
+            35.82,
+            68.94
+        ],
+        "wind_direction_10m_dominant_circular_mean": [
+            20.54260068579345,
+            311.90506080890816
+        ],
+        "shortwave_radiation_sum_sum": [
+            6227.12,
+            8014.315
+        ],
+        "shortwave_radiation_sum_mean": [
+            17.013989071038253,
+            21.89703551912568
+        ],
+        "shortwave_radiation_sum_max": [
+            23.380000000000003,
+            27.86
+        ],
+        "et0_fao_evapotranspiration_sum": [
+            1203.39738135,
+            1863.43549385
+        ],
+        "et0_fao_evapotranspiration_mean": [
+            3.2879709872950817,
+            5.0913538083333325
+        ],
+        "et0_fao_evapotranspiration_max": [
+            4.9000912,
+            8.2306185
+        ],
+        "soil_moisture_0_to_7cm_mean_mean": [
+            0.0,
+            0.561374263647541
+        ],
+        "soil_moisture_28_to_100cm_mean_mean": [
+            0.0,
+            0.5231118465437159
+        ],
+        "soil_temperature_0_to_7cm_mean_mean": [
+            22.028873547814207,
+            30.238339528688524
+        ],
+        "soil_temperature_28_to_100cm_mean_mean": [
+            21.84750611748634,
+            29.771488192622954
+        ],
+        "daylight_duration_mean": [
+            43596.295579234975,
+            43631.193398907104
+        ],
+        "sunshine_duration_mean": [
+            28937.220784289617,
+            38473.92374800546
+        ],
+        "food_spp_first": [
+            -1.0,
+            2042.5
+        ],
+        "food_available?_first": [
+            0.0,
+            1.0
+        ],
+        "TEMP_ANNUAL_RANGE": [
+            6.911204999999999,
+            20.396359999999998
+        ],
+        "APPARENT_TEMP_RANGE": [
+            11.905694000000002,
+            23.768649999999997
+        ],
+        "PRECIP_INTENSITY_RATIO_SYM": [
+            -0.3234174128553978,
+            0.09532144129067452
+        ],
+        "PRECIP_PEAK_RATIO_SYM": [
+            0.6022467139792926,
+            0.9158114811041064
+        ],
+        "SUNSHINE_DAYLIGHT_RATIO_SYM": [
+            -0.20241299891948206,
+            -0.06243678605325091
+        ],
+        "ARIDITY_INDEX_RATIO_SYM": [
+            -0.5717391537823157,
+            0.21246340024959715
+        ],
+        "SOIL_MOISTURE_DIFF": [
+            -0.02347108195355191,
+            0.05957172213524592
+        ],
+        "SOIL_TEMPERATURE_DIFF": [
+            -3.418306010516403e-05,
+            0.5352371953551884
+        ],
+        "WIND_SPEED_RANGE": [
+            12.894361499999999,
+            44.911964499999996
+        ],
+        "WIND_GUST_INTENSITY_RATIO_SYM": [
+            0.1877944913507794,
+            0.6232352595726875
+        ]
+    }
+}
