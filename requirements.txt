@@ -10,3 +10,4 @@ matplotlib
 mapclassify
 openpyxl
 IPython
+streamlit
