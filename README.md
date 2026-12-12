@@ -1,4 +1,4 @@
-# WaldRaum: Analisis Habitat Alternatif *Pongo* sp.
+# WaldRaum: Pemetaan Habitat Alternatif *Pongo* sp.
 
 > Menjaga hutan dimulai dari mengenali spesiesnya.
 
