@@ -176,6 +176,6 @@ Kelompok 02, kelas Sada 25 G:
 Daftar pustaka lengkap ada di laporan akhir proyek.
 
 Link PPT: [PPT](https://canva.link/sqfxw9l82aab2i3)      
-Link Drive Laporan Akhir: [Laporan Akhir]()     
+Link Drive Laporan Akhir: [Laporan Akhir](https://drive.google.com/drive/folders/17uSJZRgyQcGvQSiOmNGEeJau4lBSywTV?usp=sharing)     
 Link Drive Sitasi GBIF: [Sitasi](https://drive.google.com/file/d/1GFzvQlLytNJIwYfe6tLFnRi_s74wQHpH/view?usp=sharing)
 
