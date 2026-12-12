@@ -1,4 +1,4 @@
-# WaldRaum: Analisis Habitat Alternatif *Pongo* sp.
+# WaldRaum: Pemetaan Habitat Alternatif *Pongo* sp.
 
 > Menjaga hutan dimulai dari mengenali spesiesnya.
 
@@ -15,7 +15,7 @@ WaldRaum (bahasa Jerman untuk "ruang hutan") adalah proyek *data wrangling* dan 
 
 Enam sumber data dengan format berbeda (SHP, TIF, API JSON, dan TXT) disatukan ke dalam 4.503 grid berukuran 25 × 25 km di seluruh Indonesia. Hasilnya dipakai untuk melatih model klasifikasi yang memperkirakan apakah suatu koordinat memiliki kondisi lingkungan yang mirip dengan habitat *Pongo* sp., baik di dalam maupun di luar pulau sebaran aslinya. Hasil akhirnya disajikan dalam web app Streamlit.
 
-Proyek ini adalah Project Akhir mata kuliah Data Wrangling, Kelompok 07, kelas Sada 25 G.
+Proyek ini adalah Project Akhir mata kuliah Data Wrangling, Kelompok 02, kelas Sada 25 G.
 
 ---
 
@@ -158,7 +158,7 @@ Karena itu kelima model tetap disediakan di web app supaya hasilnya bisa dibandi
 
 ## Tim
 
-Kelompok 07, kelas Sada 25 G:
+Kelompok 02, kelas Sada 25 G:
 
 - Abdullah Mubarok (25031554009)
 - Doni Wahana Putra (25031554248)
@@ -176,6 +176,6 @@ Kelompok 07, kelas Sada 25 G:
 Daftar pustaka lengkap ada di laporan akhir proyek.
 
 Link PPT: [PPT](https://canva.link/sqfxw9l82aab2i3)      
-Link Drive Laporan Akhir: [Laporan Akhir]()     
+Link Drive Laporan Akhir: [Laporan Akhir](https://drive.google.com/drive/folders/17uSJZRgyQcGvQSiOmNGEeJau4lBSywTV?usp=sharing)     
 Link Drive Sitasi GBIF: [Sitasi](https://drive.google.com/file/d/1GFzvQlLytNJIwYfe6tLFnRi_s74wQHpH/view?usp=sharing)
 
