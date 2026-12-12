@@ -15,7 +15,7 @@ WaldRaum (bahasa Jerman untuk "ruang hutan") adalah proyek *data wrangling* dan 
 
 Enam sumber data dengan format berbeda (SHP, TIF, API JSON, dan TXT) disatukan ke dalam 4.503 grid berukuran 25 × 25 km di seluruh Indonesia. Hasilnya dipakai untuk melatih model klasifikasi yang memperkirakan apakah suatu koordinat memiliki kondisi lingkungan yang mirip dengan habitat *Pongo* sp., baik di dalam maupun di luar pulau sebaran aslinya. Hasil akhirnya disajikan dalam web app Streamlit.
 
-Proyek ini adalah Project Akhir mata kuliah Data Wrangling, Kelompok 07, kelas Sada 25 G.
+Proyek ini adalah Project Akhir mata kuliah Data Wrangling, Kelompok 02, kelas Sada 25 G.
 
 ---
 
