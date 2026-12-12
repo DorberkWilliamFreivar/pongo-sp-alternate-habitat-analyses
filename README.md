@@ -158,7 +158,7 @@ Karena itu kelima model tetap disediakan di web app supaya hasilnya bisa dibandi
 
 ## Tim
 
-Kelompok 07, kelas Sada 25 G:
+Kelompok 02, kelas Sada 25 G:
 
 - Abdullah Mubarok (25031554009)
 - Doni Wahana Putra (25031554248)
